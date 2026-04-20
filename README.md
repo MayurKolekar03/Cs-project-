@@ -35,7 +35,7 @@ Ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR-GITHUB-REPO-URL>
+git clone https://github.com/MayurKolekar03/Cs-project-.git
 cd "Cs project"
 ```
 
